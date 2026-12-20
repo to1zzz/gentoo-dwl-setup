@@ -12,6 +12,14 @@ This repository contains:
 * manually built components (dwl, slstatus)
 
 ---
+## Screenshots
+
+Here's how the desktop looks in action — niri, waybar, and gruvbox harmony.
+
+<div align="center">
+  <img src="screenshots/screen2.png" alt="Desktop 1" width="45%">
+  <img src="screenshots/screen1.png" alt="Desktop 2" width="45%">
+</div>
 
 # What is inside
 
